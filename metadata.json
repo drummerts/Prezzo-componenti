@@ -1,0 +1,5 @@
+{
+  "name": "Component Price Tracker",
+  "description": "Confronta i prezzi di componenti elettronici su Farnell, DigiKey, Mouser e RS (Italia).",
+  "requestFramePermissions": []
+}
